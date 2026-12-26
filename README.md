@@ -1,20 +1,20 @@
-# Домашнее задание к занятию по лекции "ELK" - `Фролов Матвей`.
+# Домашнее задание к занятию по лекции "Очереди RabbitMQ" - `Фролов Матвей`.
 # Задание № 1.
-<img width="789" height="73" alt="cluster_name" src="https://github.com/user-attachments/assets/7e1f754c-76a3-42dd-9569-e6207f1e6063" />
-
-*Изменённый cluster_name*
+<img width="1211" height="768" alt="Screenshot from 2026-12-19 10-03-44" src="https://github.com/user-attachments/assets/e3b5b78c-ae9a-4e42-8ea1-fd49620f9dc3" />
+*Веб-интерфейс RabbitMQ*
 
 # Задание № 2.
-<img width="1672" height="993" alt="Console_elastic" src="https://github.com/user-attachments/assets/6a89c015-fb99-47e0-a156-c4f9b9e4d9dd" />
+<img width="1920" height="933" alt="VirtualBox_Matthew_26_12_2026_17_36_06" src="https://github.com/user-attachments/assets/2e16deb2-27fa-4ca8-98cd-d339a6ed8272" />
+<img width="1920" height="933" alt="VirtualBox_Matthew_26_12_2026_17_44_38" src="https://github.com/user-attachments/assets/0931507c-9fcb-4e36-9a95-47afd8e75ae5" />
 
-*Результат вывода команды GET /_cluster/health?pretty*
+*Скриншоты результатов выполнения скриптов producer.py и consumer.py*
 
 # Задание № 3.
-<img width="1681" height="382" alt="Logs_Nginx" src="https://github.com/user-attachments/assets/ea7f4cd1-6159-4fac-9bbf-528e1afbbbdd" />
+<img width="1920" height="933" alt="VirtualBox_Matthew_26_12_2026_18_34_48" src="https://github.com/user-attachments/assets/21bbe7a2-c02a-468d-a6a5-87c2f15fb080" />
+*Доступные ноды кластера*
 
-*скриншот интерфейса Kibana, на котором присутствуют логи Nginx*
+<img width="1920" height="933" alt="VirtualBox_Matthew_26_12_2026_18_43_12" src="https://github.com/user-attachments/assets/2eb8bd7d-303d-493c-8f1b-6d79f79f349b" />
+*Включенная политика ha-all*
 
-# Задание № 4.
-<img width="1673" height="1006" alt="Logs_sent_to_filebeat" src="https://github.com/user-attachments/assets/32fddf19-6223-41ce-9e24-00696869d3a1" />
-
-*Результат команды по запросу логов Nginx через Filebeat*
+<img width="1920" height="933" alt="VirtualBox_Matthew_26_12_2026_18_55_36" src="https://github.com/user-attachments/assets/3b65366f-14df-422e-a081-a8a72a84ac5a" />
+*Результат работы consumer.py*
